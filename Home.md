@@ -8,7 +8,7 @@ Will, it is difficult so that you can understand how long your meat? Use a good 
 
 There is a lot of fat in butter and oil. A nonstick cooking spray is a fantastic replacement for the oils and fats that you are currently using.
 
-[Grilling made simple by raymond](https://raymond-nh.com)recommended to look at the labels when you are buying ingredients to get a recipe. Many of the most common cooking ingredients include that will not be very healthy. You need to ensure that whatever you buy is not really loaded with sugar or sodium.
+[Grilling made simple by raymond](https://raymond-nh.com) recommended to look at the labels when you are buying ingredients to get a recipe. Many of the most common cooking ingredients include that will not be very healthy. You need to ensure that whatever you buy is not really loaded with sugar or sodium.
 
 Prepare things the evening before if you false to handle doing all things in one night. Before going to bed during the night, cut up veggies, and then make the sauce the night. You will certainly be a lot less stressed plus more prepared to cook once you awaken.
 
